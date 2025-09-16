@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "title": "Camiseta Nike",
+    "description": "Camiseta deportiva original",
+    "code": "NIKE-TEE-001",
+    "price": 120000,
+    "status": true,
+    "stock": 20,
+    "category": "Ropa",
+    "thumbnails": [
+      "https://media.falabella.com/falabellaCO/116873856_01/w=800,h=800,fit=pad"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Pantalón Jeans",
+    "description": "Jeans clásicos azul oscuro",
+    "code": "JEAN-003",
+    "price": 95000,
+    "status": true,
+    "stock": 30,
+    "category": "Ropa",
+    "thumbnails": [
+      "https://leclee.com.co/cdn/shop/files/87_71_4.jpg?v=1718292170"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Sudadera con capucha",
+    "description": "Sudadera cómoda y cálida",
+    "code": "SUD-004",
+    "price": 150000,
+    "status": true,
+    "stock": 18,
+    "category": "Ropa",
+    "thumbnails": [
+      "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/c37dba98716b4688bb73ac9f0109690c_9366/buzo-con-capucha-essentials_-felpa_-logo.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Gorra snapback",
+    "description": "Gorra ajustable estilo urbano",
+    "code": "GOR-005",
+    "price": 30000,
+    "status": true,
+    "stock": 50,
+    "category": "Accesorios",
+    "thumbnails": [
+      "https://assets.adidas.com/images/w_600,f_auto,q_auto/3b40d2aab84147509c552057c8d08a16_9366/Gorra_Tour_Snapback_Estampada_Negro_JW1452_01_00_standard.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Calcetines deportivos",
+    "description": "Pack 3 pares",
+    "code": "CALC-006",
+    "price": 15000,
+    "status": true,
+    "stock": 80,
+    "category": "Accesorios",
+    "thumbnails": [
+      "https://media.falabella.com/falabellaCO/73270661_1/w=1500,h=1500,fit=pad"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Mochila urbana",
+    "description": "Mochila resistente para día a día",
+    "code": "MOCH-007",
+    "price": 90000,
+    "status": true,
+    "stock": 22,
+    "category": "Accesorios",
+    "thumbnails": [
+      "https://http2.mlstatic.com/D_NQ_NP_932689-MLU77348919309_062024-O.webp"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Reloj inteligente",
+    "description": "Smartwatch con múltiples funciones",
+    "code": "REL-008",
+    "price": 250000,
+    "status": true,
+    "stock": 10,
+    "category": "Tecnología",
+    "thumbnails": [
+      "https://exitocol.vtexassets.com/arquivos/ids/15685100/apple-watch-se-2-generacion-gps-40mm-reloj-inteligente-negro-con-caja-de-aluminio-medianoche.jpg?v=638049224250630000"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Auriculares bluetooth",
+    "description": "Sonido envolvente, inalámbricos",
+    "code": "AUR-009",
+    "price": 180000,
+    "status": true,
+    "stock": 15,
+    "category": "Tecnología",
+    "thumbnails": [
+      "https://media.falabella.com.co/falabellaCO/142974169_02/width=170,height=170,quality=70,format=webp,fit=pad"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Botas de montaña",
+    "description": "Botas impermeables para trekking",
+    "code": "BOT-010",
+    "price": 260000,
+    "status": true,
+    "stock": 8,
+    "category": "Calzado",
+    "thumbnails": [
+      "https://static.dafiti.com.co/p/adidas-performance-3268-7311912-1-product.jpg"
+    ]
+  }
+]
